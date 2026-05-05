@@ -201,6 +201,11 @@ body {
   background: var(--primary-strong);
 }
 
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
 .btn.ghost {
   border-color: var(--border);
   color: var(--text);

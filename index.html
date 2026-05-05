@@ -161,7 +161,12 @@
             <p>Phone：<a href="tel:+886911676627">0911-676-627</a></p>
             <p>Location：新北市</p>
           </div>
-          <form class="contact-form" id="contactForm">
+          <form
+            class="contact-form"
+            id="contactForm"
+            action="https://formspree.io/f/mrejqoyq"
+            method="POST"
+          >
             <label>
               姓名
               <input type="text" name="name" placeholder="請輸入姓名" required />
@@ -179,7 +184,7 @@
                 required
               ></textarea>
             </label>
-            <button class="btn primary" type="submit">送出需求</button>
+            <button class="btn primary" id="submitBtn" type="submit">送出需求</button>
             <p id="formMessage" class="form-message" aria-live="polite"></p>
           </form>
         </div>
